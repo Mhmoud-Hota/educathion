@@ -7,4 +7,5 @@ for (let i = 1; i < numbers.length; i++) {
     maxNumber = numbers[i]; 
   }
 }
-console.log( maxNumber);
+
+console.log(maxNumber);
